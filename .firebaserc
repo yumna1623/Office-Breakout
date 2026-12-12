@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "office-breakout": "notesapp-17b84"
+  },
+  "targets": {
+    "notesapp-17b84": {
+      "hosting": {
+        "game": [
+          "office-breakout-3d"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
